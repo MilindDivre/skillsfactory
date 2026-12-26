@@ -1,0 +1,23 @@
+# Isolated tools and disposable run data
+.venv*/
+__pycache__/
+.pytest_cache/
+*.py[cod]
+/sources/
+/audit/
+/Snapshot/
+/runs/
+/results/
+/reports/
+/jobs/
+/artifacts/
+/wheels/
+/.cache/
+*.whl
+.env
+.env.*
+**/.codex/
+**/auth.json
+*.pem
+*.key
+*.pfx

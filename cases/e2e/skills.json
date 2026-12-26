@@ -1,0 +1,13 @@
+{
+  "ovstage": [
+    "loading-usd"
+  ],
+  "ovphysx": [
+    "ovphysx-basic-workflow",
+    "ovphysx-output-read"
+  ],
+  "ovrtx": [
+    "stepping-and-rendering",
+    "reading-render-output"
+  ]
+}
